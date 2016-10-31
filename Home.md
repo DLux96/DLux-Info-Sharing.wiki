@@ -43,8 +43,10 @@ Any image is taken from a computer or online (or possible camera addition in the
 # Insights:
 Originally my idea was based on the tangible output being wooden blocks or something that the user could literally touch and move with ease after the image was transferred over, almost like the NYU wooden mirror project
 [[https://i.ytimg.com/vi/Wb6eFGbwPeA/maxresdefault.jpg]]
+Along the way and looking at various other ideas and possibilities online, the idea of using lights and LEDs came across almost like the old lightbright games, and decided that i liked that idea alot more, almost like a big handheld grid.[[http://www.lighthouselogic.com/content/images/2014/Apr/20131022_173137.jpg]]
 
-Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving image?) computer, resistors, capacitors, wiring.
+
+Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving image?) computer, resistors,  wiring.
 
 # Evolution Of Idea
 
@@ -58,5 +60,7 @@ My first model of the LED output started with a couple of pieces of paper and ca
 The second model used a small cardboard box and lots of pushpins, the idea for this was to get an idea if a box model would work for the grid but also to contain and house the other components such as the Arduino inside it so it would not be visible to the user, as well as a hole in the back of the container for the wiring housed inside to be able to leak out and reach the computer. This model provided the dimensions that I would take to the 3D modeling program which became a 6 by 6 by 4 inch container.
 
 [[https://github.com/DLux96/DLux-Info-Sharing/issues/1]]
+
+
 
 
