@@ -46,7 +46,7 @@ Originally my idea was based on the tangible output being wooden blocks or somet
 Along the way and looking at various other ideas and possibilities online, the idea of using lights and LEDs came across almost like the old lightbright games, and decided that i liked that idea alot more, almost like a big handheld grid.[[http://www.lighthouselogic.com/content/images/2014/Apr/20131022_173137.jpg]]
 
 
-Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving image?) computer, 250 ohm resistors,  wiring. 6 24 pin multiplexors
+Materials needed: 126 RGB Led's, 3d model , (raspberry pi / arduino) , (Kinect for moving image?) , 250 ohm resistors,  wiring. 6 24 pin multiplexors
 
 # Evolution Of Idea
 
