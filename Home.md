@@ -40,6 +40,10 @@ Anywhere
                                         (ORIGINAL IDEA)
 Any image is taken from a computer or online (or possible camera addition in the future?) and it is scanned and transferred into a physical manifestation of itself where it can then me moved around and changed by the user, in the end a new picture will be formed and it can then be sent back(digital) or the process repeats with a new image.
 
+# Insights:
+Originally my idea was based on the tangible output being wooden blocks or something that the user could literally touch and move with ease after the image was transferred over, almost like the NYU wooden mirror project
+[[https://i.ytimg.com/vi/Wb6eFGbwPeA/maxresdefault.jpg]]
+
 Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving image?) computer, resistors, capacitors, wiring.
 
 # Evolution Of Idea
