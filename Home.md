@@ -40,7 +40,7 @@ Anywhere
                                         (ORIGINAL IDEA)
 Any image is taken from a computer or online (or possible camera addition in the future?) and it is scanned and transferred into a physical manifestation of itself where it can then me moved around and changed by the user, in the end a new picture will be formed and it can then be sent back(digital) or the process repeats with a new image.
 
-
+Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving image?) computer, resistors, capacitors, wiring.
 
 # Evolution Of Idea
 
