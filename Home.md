@@ -47,11 +47,12 @@ Materials needed: RGB Led's, 3d model printed, raspberry pi, (Kinect for moving 
 
 As time went on and my idea was tweaked and refined, I decided that the final output of the selected image would be represented by LED lights. After pixelating the image and then scrubbing it in order to find out the resolution, the information would then go through Arduino or raspberry pi, which would then be taken to the LEDs which would be in a grid, the RGB values of the pixilated image would then be represented by the LEDs which in turn would recreate the image as accurately as possible based on those values. The user would then be able to interact with the image through a Kinect sensor and move parts around to create a new image. 
 
-{{https://github.com/DLux96/DLux-Info-Sharing/issues/2}}
+[[https://github.com/DLux96/DLux-Info-Sharing/issues/2]]
 
 My first model of the LED output started with a couple of pieces of paper and cardboard with markers in order to simply get an idea of the dimensions of the grid needed in order to accommodate the amount of LEDs in a ordered fashion. At the time with 240 planned LEDs, it settled into a 20 x 12 grid which I then tried to attach a light and ran a wire through it to get a sense of scale.
 
 The second model used a small cardboard box and lots of pushpins, the idea for this was to get an idea if a box model would work for the grid but also to contain and house the other components such as the Arduino inside it so it would not be visible to the user, as well as a hole in the back of the container for the wiring housed inside to be able to leak out and reach the computer. This model provided the dimensions that I would take to the 3D modeling program which became a 6 by 6 by 4 inch container.
 
+[[https://github.com/DLux96/DLux-Info-Sharing/issues/1]]
 
 
