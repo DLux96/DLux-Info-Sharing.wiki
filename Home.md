@@ -63,4 +63,11 @@ The second model used a small cardboard box and lots of pushpins, the idea for t
 
 
 
+##Unfinished Tech Schematic
+[[https://github.com/DLux96/DLux-Info-Sharing/issues/3]]
+
+One Multiplex is all wired up, other 5 should be wired in the same way to accommodate all the necessary LEDs.
+
+
+
 
