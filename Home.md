@@ -73,3 +73,6 @@ https://github.com/DLux96/DLux-Info-Sharing/issues/4
 More fleshed out schematic without the power, have to find way to power the multiplexors who have a max of 5.5 v depending on how much is on it, while the Arduino only puts out 5 on its own. Possibly add capacitors.
 
 
+##3D Modeling 
+
+[[https://github.com/DLux96/DLux-Info-Sharing/issues/5]]
