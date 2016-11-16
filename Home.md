@@ -76,3 +76,7 @@ More fleshed out schematic without the power, have to find way to power the mult
 ##3D Modeling 
 
 [[https://github.com/DLux96/DLux-Info-Sharing/issues/5]]
+
+
+##Starting code
+[[https://github.com/DLux96/DLux-Info-Sharing/issues/6]]
